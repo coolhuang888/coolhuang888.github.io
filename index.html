@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Sam Huang - SDET, QA Automation and Firmware Verification Engineer">
+<title>Sam Huang | SDET &amp; QA Automation Engineer</title>
+<style> :root { --navy: #10243a; --blue: #176b87; --teal: #20b6a8; --text: #25364a; --muted: #64748b; --light: #f3f7fa; --white: #ffffff; } * { box-sizing: border-box; margin: 0; padding: 0; } html { scroll-behavior: smooth; } body { font-family: Inter, "Segoe UI", Arial, sans-serif; background: var(--light); color: var(--text); line-height: 1.65; } a { color: inherit; text-decoration: none; } .container { max-width: 1080px; margin: auto; padding: 0 28px; } header { background: var(--navy); color: white; padding: 76px 0 64px; position: relative; overflow: hidden; } header::after { content: ""; position: absolute; width: 360px; height: 360px; border: 1px solid rgba(32,182,168,.25); border-radius: 50%; right: -100px; top: -160px; box-shadow: 0 0 0 35px rgba(32,182,168,.04), 0 0 0 75px rgba(32,182,168,.03); } .hero { position: relative; z-index: 1; } .eyebrow { color: var(--teal); text-transform: uppercase; letter-spacing: 3px; font-size: 13px; font-weight: 700; margin-bottom: 12px; } h1 { font-size: clamp(38px, 6vw, 58px); line-height: 1.15; margin-bottom: 12px; } .hero-subtitle { font-size: 21px; color: #b9d4df; font-weight: 500; } .hero-description { max-width: 720px; color: #d5e1e9; margin-top: 22px; font-size: 16px; } .contact { display: flex; flex-wrap: wrap; gap: 20px; margin-top: 28px; color: #d5e1e9; font-size: 14px; } .contact a:hover { color: var(--teal); } nav { background: white; border-bottom: 1px solid #e3eaf0; position: sticky; top: 0; z-index: 10; } .nav-inner { display: flex; align-items: center; justify-content: space-between; min-height: 58px; } .nav-links { display: flex; gap: 26px; flex-wrap: wrap; } .nav-links a { font-size: 13px; font-weight: 600; color: var(--muted); } .nav-links a:hover { color: var(--teal); } .print-btn { background: var(--navy); color: white; border: none; border-radius: 6px; padding: 9px 15px; cursor: pointer; font-size: 13px; font-weight: 600; } .print-btn:hover { background: var(--blue); } main { padding: 52px 0 70px; } section { margin-bottom: 52px; scroll-margin-top: 85px; } .section-title { display: flex; align-items: center; gap: 13px; margin-bottom: 25px; color: var(--navy); font-size: 23px; } .section-title::before { content: ""; width: 5px; height: 27px; background: var(--teal); border-radius: 5px; } .summary { background: white; border-radius: 12px; padding: 28px 32px; box-shadow: 0 4px 18px rgba(16,36,58,.04); font-size: 15px; } .experience { display: grid; gap: 20px; } .job { background: white; border-radius: 12px; padding: 28px 32px; box-shadow: 0 4px 18px rgba(16,36,58,.04); border-left: 3px solid var(--teal); } .job-header { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin-bottom: 15px; } .job h3 { color: var(--navy); font-size: 19px; } .company { color: var(--blue); font-weight: 700; font-size: 14px; } .date { color: var(--muted); font-size: 13px; white-space: nowrap; } .job ul { padding-left: 20px; margin-top: 10px; } .job li { padding-left: 4px; margin-bottom: 8px; font-size: 14px; } .job li::marker { color: var(--teal); } .job strong { color: var(--navy); } .skills-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; } .skill-card { background: white; border-radius: 10px; padding: 23px; box-shadow: 0 4px 18px rgba(16,36,58,.04); } .skill-card h3 { color: var(--blue); font-size: 15px; margin-bottom: 12px; } .tags { display: flex; flex-wrap: wrap; gap: 8px; } .tag { background: #eaf4f6; color: #17627a; border-radius: 5px; padding: 5px 10px; font-size: 12px; font-weight: 600; } .education-card { background: white; border-radius: 10px; padding: 23px 28px; margin-bottom: 14px; box-shadow: 0 4px 18px rgba(16,36,58,.04); } .education-card h3 { color: var(--navy); font-size: 17px; } .education-card p { color: var(--muted); font-size: 14px; } .certifications { display: flex; flex-wrap: wrap; gap: 12px; } .certification { background: white; border: 1px solid #dce8ed; border-radius: 8px; padding: 12px 17px; font-size: 14px; font-weight: 600; color: var(--navy); } footer { background: var(--navy); color: #b9cbd6; text-align: center; padding: 25px; font-size: 13px; } @media (max-width: 700px) { .container { padding: 0 18px; } header { padding: 55px 0 45px; } .nav-inner { padding: 12px 0; align-items: flex-start; gap: 12px; } .nav-links { gap: 12px; } .nav-links a { font-size: 12px; } .print-btn { white-space: nowrap; } .skills-grid { grid-template-columns: 1fr; } .job, .summary { padding: 22px; } .job-header { flex-direction: column; gap: 4px; } } @media print { body { background: white; } nav, .print-btn { display: none !important; } header { padding: 35px 0; } main { padding-top: 25px; } section { break-inside: avoid; } .job, .summary, .skill-card, .education-card { box-shadow: none; border: 1px solid #e2e8f0; } a { text-decoration: none; } } .nav-links { flex-wrap: wrap; } .summary p + p { margin-top: .75em; } .summary a { text-decoration: underline; text-underline-offset: .16em; } a:focus-visible, button:focus-visible { outline: 2px solid var(--blue); outline-offset: 4px; } .footer-languages { display: inline-block; } @media (max-width: 700px) { .nav-inner { flex-wrap: wrap; } section { scroll-margin-top: 125px; } } @media print { @page { size: A4; margin: 13mm; } section { break-inside: auto; margin-bottom: 22px; } h2, h3 { break-after: avoid; } .job, .skill-card, .education-card { break-inside: avoid; } header, footer { background: #fff; color: #10243a; padding: 12px 0; } header::after { display: none; } .eyebrow, .hero-subtitle, .hero-description, .contact, .date { color: #25364a; } .container { padding: 0; } .job, .summary, .skill-card, .education-card { padding: 12px; } .job li, .summary { font-size: 10pt; } main { padding: 10px 0; } } 
+/* Visual refinements */
+:root{--navy:#0d2339;--blue:#17677f;--teal:#28c9b9;--text:#26394b;--muted:#536a7e;--light:#f1f5f8;}
+body{font-family:"Segoe UI",Arial,sans-serif;}
+header{background:linear-gradient(120deg,#0d2339 0%,#183c52 100%);padding:68px 0 50px;}
+.hero-subtitle{max-width:780px;font-size:clamp(18px,2.4vw,25px);line-height:1.45;}
+.hero-description{max-width:680px;font-size:17px;}
+.contact{margin-top:18px;gap:8px 22px;}
+.hero-metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));max-width:800px;margin-top:32px;border:1px solid #ffffff27;border-radius:12px;background:#ffffff08;}
+.hero-metrics>div{padding:18px 21px;display:flex;flex-direction:column;gap:3px;}
+.hero-metrics>div+div{border-left:1px solid #ffffff27;}
+.hero-metrics strong{font-size:31px;color:var(--teal);line-height:1.2;font-weight:700;}
+.hero-metrics span{color:#dae8ef;font-size:13px;line-height:1.45;}
+.hero-cta{display:inline-flex;gap:14px;align-items:center;margin-top:26px;padding:10px 17px;background:var(--teal);color:#092237;font-weight:700;border-radius:8px;font-size:14px;}
+.hero-cta:hover{background:#6ee7da;}
+.section-title{letter-spacing:-.35px;font-weight:700;}
+.job{border-left:4px solid #249e99;}
+.job h3{font-size:20px;line-height:1.4;}
+.job .company{font-size:15px;}
+.job li{font-size:15px;}
+.summary{font-size:16px;}
+.skill-card h3{line-height:1.4;}
+.certification{border-left:3px solid #249e99;}
+a:focus-visible,button:focus-visible{outline:3px solid #249e99;outline-offset:3px;}
+@media(max-width:700px){header{padding:42px 0 34px}.hero-metrics{margin-top:24px;grid-template-columns:1fr}.hero-metrics>div{padding:12px 16px}.hero-metrics>div+div{border-left:none;border-top:1px solid #ffffff27}.hero-metrics strong{font-size:26px}.hero-description{font-size:16px}.nav-inner{position:relative}.nav-links{gap:8px 15px}.job li{font-size:14px}.job h3{font-size:18px}.contact{font-size:13px}.section-title{font-size:22px}.print-btn{padding:7px 11px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{header{background:#fff!important;color:#0d2339!important;padding:0 0 12px}.hero-metrics,.hero-cta{display:none!important}h1{font-size:32pt}.hero-subtitle{font-size:14pt}.hero-description{font-size:10.5pt;margin-top:8px}.contact{margin-top:8px}.job{break-inside:auto;padding:11px 13px}.job-header{break-after:avoid}.job li{break-inside:avoid;font-size:10pt;margin-bottom:4px}.experience{gap:10px}.skills-grid{gap:8px}.skill-card{padding:10px}.tag{padding:2px 5px;font-size:9pt}.section-title{font-size:16pt;margin-bottom:8px}.section-title::before{height:18px}.summary{font-size:10.5pt;padding:12px}.education-card{padding:10px;margin-bottom:7px}.certification{padding:6px 9px;font-size:10pt}.certifications{gap:6px}footer{font-size:9pt}.hero-description,.hero-subtitle{color:#26394b!important}}
+</style>
+</head>
+<body>
+<header>
+<div class="container hero">
+<div class="eyebrow">Software Quality &amp; Engineering</div>
+<h1>Sam Huang</h1>
+<div class="hero-subtitle"> Senior Software Development Engineer in Test | QA Automation </div>
+<p class="hero-description">I build Python test automation and validate firmware for networked devices, drawing on 9+ years across software development and quality engineering.</p>
+<div class="contact"><span>Taipei, Taiwan</span><span>Python · Firmware · Network Security</span></div>
+<div class="hero-metrics" aria-label="Career highlights">
+<div><strong>9+</strong><span>Years in software &amp; quality engineering</span></div>
+<div><strong>1–3</strong><span>Firmware versions verified per week</span></div>
+<div><strong>2019</strong><span>R&amp;D 100 Award team project</span></div>
+</div><a class="hero-cta" href="#experience">Explore my experience <span aria-hidden="true">↓</span></a>
+</div>
+</header>
+<nav aria-label="Resume sections">
+<div class="container nav-inner">
+<div class="nav-links">
+<a href="#about">About</a>
+<a href="#experience">Experience</a>
+<a href="#skills">Skills</a>
+<a href="#education">Education</a>
+<a href="#certifications">Certifications</a>
+<a href="#achievements-research">Research</a>
+</div>
+<button type="button" class="print-btn" onclick="window.print()">Print / Save as PDF</button>
+</div>
+</nav>
+<main class="container">
+<section id="about"><h2 class="section-title">Professional Summary</h2><div class="summary">Software Development Engineer in Test (SDET) with 9+ years of experience spanning software development, test automation, firmware verification, and network security products. Skilled in Python-based automation, API and end-to-end testing, and AI-assisted test development. Hands-on experience validating networking devices and cloud-based security products, backed by backend development, troubleshooting, and cross-functional collaboration. Focused on improving test coverage, release confidence, and QA efficiency.</div></section>
+<section id="experience">
+<h2 class="section-title">Professional Experience</h2>
+<div class="experience">
+<article class="job">
+<div class="job-header">
+<div>
+<h3>Software Development Engineer in Test</h3>
+<div class="company">Ubiquiti, Inc.</div>
+</div>
+<div class="date">Feb 2025 – Present</div>
+</div>
+<ul>
+<li>Validate firmware and hardware changes across UniFi consoles, gateways, and network video recorders, covering setup, recovery, firmware upgrades, backup restoration, and networking.</li>
+<li>Run manual and automated validation for approximately 1–3 firmware versions per week, sampling 1–2 devices per product series and testing shared workflows alongside series-specific features.</li>
+<li>Leverage AI-assisted development to accelerate automation suites for QoS, IGMP Snooping and Proxy, RAID 5/6/10, and Network and Protect app performance benchmarking on NPI models.</li>
+<li>Develop end-to-end coverage for backup-list and circuit-breaker features to reduce manual validation effort.</li>
+<li><strong>MQA management system:</strong> Designed and developed a centralized firmware-release test tracker, enabling QA engineers to document coverage, validation tickets, newly discovered issues, and release-specific records for improved traceability.</li>
+<li>Use AI tools including Claude to analyze customer-reported issues, generate ticket-specific verification scripts, and establish structured reproduction and validation procedures across console, gateway, and NVR platforms.</li>
+</ul>
+</article>
+<article class="job">
+<div class="job-header">
+<div>
+<h3>Senior Software QA Engineer</h3>
+<div class="company">Fortinet, Inc.</div>
+</div>
+<div class="date">Sep 2022 – Feb 2025</div>
+</div>
+<ul>
+<li> Performed end-to-end quality assurance for FortiAppSec Cloud, a SaaS-based Web Application Firewall (WAF) security product. </li>
+<li> Validated frontend, backend, REST APIs, databases, controllers, load balancers, and WAF engines. </li>
+<li>Investigated WAF security behavior and root causes using AWS EC2, DynamoDB, and Lambda; collaborated with development teams on issue resolution.</li>
+<li> Developed Python test scripts for WAF detection and attack logging; maintained and executed Robot Framework regression suites. </li>
+<li> Investigated customer issues and collaborated with teams across Taiwan, the United States, and Canada. </li>
+</ul>
+</article>
+<article class="job">
+<div class="job-header">
+<div>
+<h3>Software Engineer</h3>
+<div class="company">Compal Electronics, Inc.</div>
+</div>
+<div class="date">Oct 2020 – Sep 2022</div>
+</div>
+<ul>
+<li> Developed Python automation tools using OpenCV, Pandas, PyAutoGUI, and Tkinter. </li>
+<li> Built internal web applications using Django and MySQL to improve engineering workflows. </li>
+<li> Benchmarked Dell notebook performance across BIOS releases using Cinebench, 3DMark, and PCMark. </li>
+<li> Performed BIOS release validation and evaluated thermal, acoustic, cosmetic, and performance characteristics. </li>
+<li> Validated Intel Project Athena / Intel Evo requirements using Intel Assessment Tool, including responsiveness, battery life, Modern Standby, and fast charging. </li>
+</ul>
+</article>
+<article class="job">
+<div class="job-header">
+<div>
+<h3>Associate Engineer</h3>
+<div class="company">Institute for Information Industry</div>
+</div>
+<div class="date">Nov 2017 – Oct 2020</div>
+</div>
+<ul>
+<li> Developed the Departure-Travel cross-platform AR mobile application with Unity 3D and C#, including AR camera and warranty information management. </li>
+<li> Built a face recognition solution using Python, TensorFlow, and OpenCV, with Ruby on Rails and MySQL backend services and Docker-supported continuous delivery. </li>
+
+<li> Developed backend services, MySQL data management, and REST APIs for a Digital Twin Aqua-Solution enabling water-quality monitoring, equipment-status visibility, and AI-based alerts. </li>
+<li> Contributed to a project recognized by the 2019 R&D 100 Awards. </li>
+</ul>
+</article>
+</div>
+</section>
+<section id="skills">
+<h2 class="section-title">Technical Skills</h2>
+<div class="skills-grid">
+<div class="skill-card">
+<h3>Languages &amp; Frameworks</h3>
+<div class="tags">
+<span class="tag">Python</span>
+<span class="tag">Ruby</span>
+<span class="tag">Ruby on Rails</span>
+<span class="tag">Django</span>
+<span class="tag">C#</span><span class="tag">Linux</span>
+</div>
+</div>
+<div class="skill-card">
+<h3>QA &amp; Test Automation</h3>
+<div class="tags">
+<span class="tag">Robot Framework</span>
+<span class="tag">pytest</span>
+<span class="tag">API Testing</span>
+<span class="tag">E2E Testing</span>
+<span class="tag">Regression Testing</span>
+<span class="tag">Firmware Validation</span>
+<span class="tag">Performance Testing</span>
+</div>
+</div>
+<div class="skill-card">
+<h3>Networking &amp; Security</h3>
+<div class="tags">
+<span class="tag">TCP/IP</span>
+<span class="tag">QoS</span>
+<span class="tag">IGMP</span>
+<span class="tag">VLAN</span>
+<span class="tag">WAF</span>
+<span class="tag">OWASP Top 10</span>
+<span class="tag">DDoS</span>
+</div>
+</div>
+<div class="skill-card">
+<h3>Tools &amp; Technologies</h3>
+<div class="tags">
+<span class="tag">AWS EC2</span><span class="tag">DynamoDB</span><span class="tag">Lambda</span>
+<span class="tag">Docker</span>
+<span class="tag">Jenkins</span>
+<span class="tag">Git</span>
+<span class="tag">MySQL</span><span class="tag">REST APIs</span>
+<span class="tag">Postman</span>
+<span class="tag">cURL</span>
+
+</div>
+</div>
+<div class="skill-card"><h3>AI-Assisted Development</h3><div class="tags"><span class="tag">Claude</span><span class="tag">Cursor</span><span class="tag">AI-assisted test development</span></div></div>
+</div>
+</section>
+<section id="education">
+<h2 class="section-title">Education</h2>
+<div class="education-card">
+<h3>National Cheng Kung University</h3>
+<p>Master of Science in Geomatics | 2015 – 2017</p>
+<p>GPA: 4.08</p>
+</div>
+<div class="education-card">
+<h3>National Cheng Kung University</h3>
+<p>Bachelor of Science in Geomatics | 2011 – 2015</p>
+<p>GPA: 3.88</p>
+</div>
+</section>
+<section id="certifications">
+<h2 class="section-title">Professional Certifications</h2>
+<div class="certifications">
+<div class="certification">Project Management Professional (PMP)</div>
+<div class="certification">PMI Agile Certified Practitioner (PMI-ACP)</div>
+<div class="certification">Certified ScrumMaster (CSM)</div>
+<div class="certification">Fortinet NSE 1–3</div>
+</div>
+</section>
+<section id="achievements-research">
+<h2 class="section-title">Achievements &amp; Research</h2>
+<div class="summary">
+<p><strong>2019 R&amp;D 100 Award (team project).</strong> Developed backend services and REST APIs for the Institute for Information Industry’s <a href="https://www.rdworldonline.com/2019-rd-100-award-winners/">Digital Twin Solutions for Smart Farming</a> project.</p>
+<p><strong>Academic honors.</strong> Phi Tau Phi Scholastic Honor Society; Outstanding Pre-graduate Student Project Award, Advanced Semiconductor Engineering.</p>
+<p><strong>Research.</strong> Conference presentations in mobile mapping, indoor navigation, image-based localization, and smartphone positioning, 2015–2017. Master’s thesis: <em>The Development of Image-Based Indoor Positioning and Image Recognition Technologies Using Smartphones</em> (National Cheng Kung University, 2017).</p>
+</div>
+</section>
+</main>
+<footer>Sam Huang · SDET &amp; QA Automation Engineer <span class="footer-languages">· Mandarin Chinese · English (TOEIC 805)</span></footer>
+</body>
+</html>
